@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enjeux | Controverse Données</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Roboto&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <div class="logo">Controverse</div>
+
+        <input type="checkbox" id="burger" class="burger-checkbox">
+        <label for="burger" class="burger">☰</label>
+
+        <ul class="nav-links" id="navMenu">
+            <li><a href="index.html">Accueil</a></li>
+
+            <li class="dropdown">
+                <a>Acteurs & Enjeux</a>
+                <ul class="submenu">
+                    <li><a href="page1.html">Acteurs</a></li>
+                    <li><a href="page2.html">Enjeux</a></li>
+                </ul>
+            </li>
+
+            <li class="dropdown">
+                <a href="https://view.genially.com/69247d8b1a64bb92e11c119f/interactive-content-frise-chronologique-des-acteurs-de-la-collecte-de-donnees">Histoire</a>
+            </li>
+
+            <li><a href="contact.html">Contact</a></li>
+
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section class="page-header">
+        <div class="container">
+            <h2>Les Enjeux de la Controverse</h2>
+            <p>Comprendre les dimensions économiques, éthiques, juridiques et techniques du débat.</p>
+
+            <nav class="anchor-nav">
+                <a href="#economiques">Économiques</a>
+                <a href="#ethiques">Éthiques</a>
+                <a href="#juridiques">Juridiques</a>
+                <a href="#techniques">Techniques</a>
+            </nav>
+        </div>
+    </section>
+
+    <section id="economiques" class="content-section">
+        <div class="container">
+            <div class="actor-header">
+                <h3>Enjeux Économiques</h3>
+                <p>Le modèle du web "gratuit" a un prix caché.</p>
+            </div>
+
+            <article class="actor-block">
+                <h4>L'Économie de l'Attention</h4>
+                <p>La gratuité des services (Google, Facebook) est financée par la vente de nos données aux annonceurs.</p>
+
+                <div class="economic-model">
+                    <div class="box">
+                        <strong>1. Service Gratuit</strong>
+                        <p>Attire l'utilisateur</p>
+                    </div>
+                    <div class="box">
+                        <strong>2. Collecte</strong>
+                        <p>Données comportementales</p>
+                    </div>
+                    <div class="box">
+                        <strong>3. Vente</strong>
+                        <p>Ciblage publicitaire</p>
+                    </div>
+                </div>
+
+                <h4>Les Chiffres de l'Industrie</h4>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-number">740 Mds $</div>
+                        <p>Marché mondial de la pub digitale</p>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">+9%</div>
+                        <p>Croissance annuelle moyenne</p>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section id="ethiques" class="content-section alt-bg">
+        <div class="container">
+            <div class="actor-header">
+                <h3>Enjeux Éthiques</h3>
+                <p>Vie privée, manipulation et consentement.</p>
+            </div>
+
+            <article class="actor-block">
+                <h4>Le Consentement Illusoire</h4>
+                <p>Les conditions d'utilisation sont trop longues. Une étude a montré qu'il faudrait <strong>76 jours de travail</strong> par an pour lire toutes les conditions des services qu'un utilisateur moyen utilise.</p>
+
+                <div class="concerns-grid">
+                    <div class="box">
+                        <h5>Manipulation</h5>
+                        <p>Les "Dark Patterns" nous poussent à accepter le traçage sans réfléchir.</p>
+                    </div>
+                    <div class="box">
+                        <h5>Discrimination Algorithmique</h5>
+                        <p>Certaines pubs (emploi, logement) peuvent exclure des minorités sans le vouloir, en se basant sur des profils types.</p>
+                    </div>
+                    <div class="box">
+                        <h5>Enfants & Ados</h5>
+                        <p>Des populations vulnérables sont ciblées alors qu'elles ne comprennent pas les enjeux.</p>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section id="juridiques" class="content-section">
+        <div class="container">
+            <div class="actor-header">
+                <h3>Enjeux Juridiques</h3>
+                <p>Le RGPD face aux géants mondiaux.</p>
+            </div>
+
+            <article class="actor-block">
+                <h4>Le RGPD (Europe)</h4>
+                <p>C'est le règlement le plus strict au monde pour protéger nos données.</p>
+
+                <ul class="role-list">
+                    <li class="role-item"><strong>Consentement explicite :</strong> Les cases ne doivent plus être pré-cochées.</li>
+                    <li class="role-item"><strong>Droit à l'oubli :</strong> Vous pouvez demander l'effacement de vos données.</li>
+                    <li class="role-item"><strong>Transparence :</strong> Les sites doivent dire clairement ce qu'ils font.</li>
+                </ul>
+
+                <div class="box">
+                    <strong>Le problème :</strong> Internet n'a pas de frontières. Les données européennes partent souvent aux USA, ce qui crée des conflits juridiques constants.
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section id="techniques" class="content-section alt-bg">
+        <div class="container">
+            <div class="actor-header">
+                <h3>Enjeux Techniques</h3>
+                <p>La course entre traçage et protection.</p>
+            </div>
+
+            <article class="actor-block">
+                <h4>Comment sommes-nous tracés ?</h4>
+                <div class="grid-2">
+                    <div class="box">
+                        <h5>Cookies Tiers</h5>
+                        <p>Des petits fichiers qui nous suivent de site en site. Bientôt supprimés par Google Chrome.</p>
+                    </div>
+                    <div class="box">
+                        <h5>Fingerprinting</h5>
+                        <p>On identifie votre appareil grâce à sa configuration unique (écran, polices, batterie) sans même utiliser de cookies.</p>
+                    </div>
+                </div>
+
+                <h4 style="margin-top: 30px;">Les alternatives ?</h4>
+                <p>Des solutions comme la <strong>Privacy Sandbox</strong> de Google ou le ciblage contextuel (basé sur le contenu de la page) tentent de concilier pub et vie privée.</p>
+            </article>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <div class="container">
+        <p>© 2025 — SAÉ 1.06 - Projet pédagogique sur la controverse des données personnelles | <a href="sources.html">Sources</a></p>
+    </div>
+</footer>
+
+</body>
+</html>

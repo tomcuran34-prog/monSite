@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acteurs | Controverse Données</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Roboto&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <div class="logo">Controverse</div>
+
+        <input type="checkbox" id="burger" class="burger-checkbox">
+        <label for="burger" class="burger">☰</label>
+
+        <ul class="nav-links" id="navMenu">
+            <li><a href="index.html">Accueil</a></li>
+
+            <li class="dropdown">
+                <a>Acteurs & Enjeux</a>
+                <ul class="submenu">
+                    <li><a href="page1.html">Acteurs</a></li>
+                    <li><a href="page2.html">Enjeux</a></li>
+                </ul>
+            </li>
+
+            <li class="dropdown">
+                <a href="https://view.genially.com/69247d8b1a64bb92e11c119f/interactive-content-frise-chronologique-des-acteurs-de-la-collecte-de-donnees">Histoire</a>
+            </li>
+
+            <li><a href="contact.html">Contact</a></li>
+
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section class="page-header">
+        <div class="container">
+            <h2>Les Acteurs du Débat</h2>
+            <p>Qui sont les parties prenantes de cette controverse et quels sont leurs intérêts ?</p>
+            <nav class="anchor-nav">
+                <a href="#entreprises">Entreprises</a>
+                <a href="#utilisateurs">Utilisateurs</a>
+                <a href="#regulateurs">Régulateurs</a>
+                <a href="#associations">Associations</a>
+                <a href="#legislateurs">Législateurs</a>
+            </nav>
+        </div>
+    </section>
+
+    <section id="entreprises" class="content-section">
+        <div class="container">
+            <div class="actor-header">
+                <h3>Les Entreprises Technologiques</h3>
+                <span class="actor-tag">Acteur Principal</span>
+            </div>
+
+            <div class="actor-content">
+                <div class="actor-intro">
+                    <p>Les GAFAM (Google, Apple, Facebook/Meta, Amazon, Microsoft) et autres géants du numérique sont au cœur de cette controverse. Leur modèle économique repose largement sur l'exploitation des données utilisateurs pour la publicité ciblée.</p>
+                </div>
+
+                <h4>Leurs Arguments</h4>
+                <div class="arguments-list">
+                    <div class="box">
+                        <strong>Services gratuits et accessibles</strong>
+                        <p>La publicité ciblée permet d'offrir des services gratuits à des milliards d'utilisateurs dans le monde. Gmail, Facebook, YouTube seraient impossibles à maintenir sans cela.</p>
+                    </div>
+
+                    <div class="box">
+                        <strong>Financement de l'innovation</strong>
+                        <p>Les revenus publicitaires financent la recherche et le développement de nouvelles technologies : intelligence artificielle, réalité virtuelle, services cloud, etc.</p>
+                    </div>
+
+                    <div class="box">
+                        <strong>Consentement des utilisateurs</strong>
+                        <p>Les utilisateurs acceptent les conditions d'utilisation et peuvent paramétrer leurs préférences. Le consentement est obtenu avant toute collecte de données.</p>
+                    </div>
+                </div>
+
+                <h4>Exemples Concrets</h4>
+                <div class="examples-grid">
+                    <div class="example-card">
+                        <h5>Google (Alphabet)</h5>
+                        <p><strong>237 milliards de dollars</strong> de revenus publicitaires en 2023. Google Ads et YouTube sont les principales sources.</p>
+                    </div>
+
+                    <div class="example-card">
+                        <h5>Meta (Facebook)</h5>
+                        <p><strong>131 milliards de dollars</strong> de revenus publicitaires. Pratiquement 98% des revenus proviennent de la publicité ciblée.</p>
+                    </div>
+
+                    <div class="example-card">
+                        <h5>Amazon</h5>
+                        <p><strong>46 milliards de dollars</strong> de revenus publicitaires. Amazon exploite les données d'achat pour cibler les consommateurs.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="utilisateurs" class="content-section alt-bg">
+        <div class="container">
+            <div class="actor-header">
+                <h3>Les Utilisateurs</h3>
+                <span class="actor-tag user">Concernés Directs</span>
+            </div>
+
+            <div class="actor-content">
+                <div class="actor-intro">
+                    <p>Les utilisateurs sont à la fois les bénéficiaires des services gratuits et les personnes dont les données sont exploitées. Leur position est souvent ambivalente.</p>
+                </div>
+
+                <h4>Leurs Préoccupations</h4>
+                <div class="concerns-grid">
+                    <div class="box">
+                        <h5>Manque de transparence</h5>
+                        <p>Les conditions d'utilisation sont souvent incompréhensibles. Peu d'utilisateurs savent réellement quelles données sont collectées.</p>
+                    </div>
+
+                    <div class="box">
+                        <h5>Absence de contrôle</h5>
+                        <p>Même avec des paramètres de confidentialité, les utilisateurs ont peu de maîtrise réelle sur leurs données.</p>
+                    </div>
+
+                    <div class="box">
+                        <h5>Manipulation psychologique</h5>
+                        <p>Les algorithmes publicitaires peuvent exploiter des vulnérabilités psychologiques et influencer les comportements d'achat.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="regulateurs" class="content-section">
+        <div class="container">
+            <div class="actor-header">
+                <h3>Les Régulateurs</h3>
+                <span class="actor-tag regulator">Autorités de Contrôle</span>
+            </div>
+
+            <div class="actor-content">
+                <div class="actor-intro">
+                    <p>Les autorités de protection des données, comme la CNIL en France ou les autorités européennes, font respecter les règles.</p>
+                </div>
+
+                <h4>Leur Rôle</h4>
+                <div class="role-list">
+                    <div class="box">
+                        <strong>Contrôler et sanctionner</strong>
+                        <p>Vérifier la conformité au RGPD. Prononcer des sanctions financières (jusqu'à 4% du chiffre d'affaires mondial).</p>
+                    </div>
+
+                    <div class="box">
+                        <strong>Conseiller et informer</strong>
+                        <p>Accompagner les entreprises dans leur mise en conformité et informer les citoyens sur leurs droits.</p>
+                    </div>
+
+                    <div class="box">
+                        <strong>Enquêter sur les plaintes</strong>
+                        <p>Traiter les réclamations des utilisateurs et mener des investigations sur les pratiques des entreprises.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="associations" class="content-section alt-bg">
+        <div class="container">
+            <div class="actor-header">
+                <h3>Les Associations et ONG</h3>
+                <span class="actor-tag activist">Défenseurs</span>
+            </div>
+
+            <div class="actor-content">
+                <div class="actor-intro">
+                    <p>De nombreuses organisations militent pour une meilleure protection de la vie privée et dénoncent les abus.</p>
+                </div>
+
+                <div class="orgs-grid">
+                    <div class="box">
+                        <h5>La Quadrature du Net</h5>
+                        <p>Association française de défense des libertés sur Internet. Elle mène des actions en justice contre les GAFAM.</p>
+                    </div>
+
+                    <div class="box">
+                        <h5>Electronic Frontier Foundation (EFF)</h5>
+                        <p>ONG américaine défendant les libertés numériques. Elle développe des outils de protection comme Privacy Badger.</p>
+                    </div>
+
+                    <div class="box">
+                        <h5>NOYB</h5>
+                        <p>Organisation européenne fondée par Max Schrems. Elle a obtenu des décisions majeures contre Facebook et Google.</p>
+                    </div>
+                </div>
+
+                <h4>Leurs Combats</h4>
+                <ul class="fights-list" style="padding-left: 20px;">
+                    <li>Interdiction du ciblage publicitaire sans consentement explicite</li>
+                    <li>Transparence totale sur les algorithmes</li>
+                    <li>Fin du pistage entre différents sites</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="legislateurs" class="content-section">
+        <div class="container">
+            <div class="actor-header">
+                <h3>Les Législateurs</h3>
+                <span class="actor-tag legislator">Décideurs Politiques</span>
+            </div>
+
+            <div class="actor-content">
+                <div class="actor-intro">
+                    <p>Les gouvernements et parlements créent les règles encadrant l'exploitation des données.</p>
+                </div>
+
+                <h4>Approches par Région</h4>
+                <div class="approaches-grid">
+                    <div class="box">
+                        <h5>Union Européenne</h5>
+                        <p><strong>Approche protectrice</strong></p>
+                        <p>Le RGPD (2018) est la réglementation la plus stricte. L'Europe tente d'imposer ses standards (Digital Services Act).</p>
+                    </div>
+
+                    <div class="box">
+                        <h5>États-Unis</h5>
+                        <p><strong>Approche libérale</strong></p>
+                        <p>Pas de loi fédérale générale. Approche par secteur ou par État (comme la Californie). Lobbying intense des GAFAM.</p>
+                    </div>
+
+                    <div class="box">
+                        <h5>Chine</h5>
+                        <p><strong>Approche étatique</strong></p>
+                        <p>Loi PIPL (2021) inspirée du RGPD mais avec un fort contrôle de l'État sur les données.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="container">
+            <h3>Continuez l'Exploration</h3>
+            <p>Maintenant que vous connaissez les acteurs, découvrez les enjeux qui structurent ce débat</p>
+            <a href="page2.html" class="btn btn-large">Découvrir les enjeux</a>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="container">
+        <p>© 2025 — SAÉ 1.06 - Projet pédagogique sur la controverse des données personnelles | <a href="sources.html">Sources</a></p>
+    </div>
+</footer>
+</body>
+</html>
